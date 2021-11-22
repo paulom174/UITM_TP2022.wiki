@@ -15,6 +15,7 @@
 | Brain Storming | 15min     | We ended up choosing the 5-day forecast app but we discussed also a web page that showed a network between cities points.     |
 | Technologies | 5min     | React was suggested from the beginning.     |
 | Task Distribution| 5min     |     |
+| Role Distribution| 5min     |     |
 | Others Topics | 5min     |      |
 
 ***
