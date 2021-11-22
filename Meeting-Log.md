@@ -1,4 +1,4 @@
-# Meetings Log
+# Meeting Logs
 
 ## 01/11/2021 Meeting 
 
