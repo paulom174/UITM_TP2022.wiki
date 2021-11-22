@@ -1,24 +1,26 @@
-Project Title
+Weasy
 ===
 
 ## Project Description
 
-Nameless is a simple tool that allows its users to check the weather within a 5-day range of the current date, in which every city the user requests. 
+Weasy is a simple tool that allows its users to check the weather within a 5-day range of the current date, in which every city the user requests. 
 
 It consists on a webapp developed using React, which fetchs information thanks to a weather forecast API and it displays it on the screen according to the user's researched city. 
 
 ## Business Need
 
-Nameless was not designed to be a competitive in the market. It is supposed to be simple and free application that grants users access to information according to their needs.
+Weasy was not designed to be a competitive in the market. It is supposed to be simple and free application that grants users access to information according to their needs.
 
 ## Architecture
 
-The following diagram shows Nameless planed architecture:
+The following diagram shows Weasy planed architecture:
 
 ![](https://i.imgur.com/eyj4mjv.png)
 
 
 ## Mockups
+
+Still in development
 
 ## User story
 
